@@ -1,0 +1,10 @@
+{
+  "marketplace_operator": {
+    "name": "Operatore del marketplace",
+    "description": "Gestisce il marketplace dei servizi: annunci, richieste di incarico, offerte, ordini in deposito a garanzia, controversie, recensioni e profili dei fornitori."
+  },
+  "marketplace_analyst": {
+    "name": "Analista del marketplace",
+    "description": "Accesso in sola lettura ad annunci, richieste di incarico, offerte, ordini in deposito a garanzia, controversie, recensioni e profili dei fornitori. Non può modificare nulla."
+  }
+}

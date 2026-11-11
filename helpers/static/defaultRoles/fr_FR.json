@@ -1,0 +1,10 @@
+{
+  "marketplace_operator": {
+    "name": "Opérateur de la place de marché",
+    "description": "Dirige la place de marché de services : annonces, demandes de mission, offres, commandes sous séquestre, litiges, avis et profils de prestataires."
+  },
+  "marketplace_analyst": {
+    "name": "Analyste de la place de marché",
+    "description": "Accès en lecture seule aux annonces, demandes de mission, offres, commandes sous séquestre, litiges, avis et profils de prestataires. Ne peut rien modifier."
+  }
+}

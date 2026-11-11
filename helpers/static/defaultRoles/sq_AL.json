@@ -1,0 +1,10 @@
+{
+  "marketplace_operator": {
+    "name": "Operator i tregut",
+    "description": "Drejton tregun e shërbimeve: listimet, kërkesat për punë, ofertat, porositë me garanci, mosmarrëveshjet, vlerësimet dhe profilet e ofruesve."
+  },
+  "marketplace_analyst": {
+    "name": "Analist i tregut",
+    "description": "Qasje vetëm për lexim në listimet, kërkesat për punë, ofertat, porositë me garanci, mosmarrëveshjet, vlerësimet dhe profilet e ofruesve. Nuk mund të ndryshojë asgjë."
+  }
+}

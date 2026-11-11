@@ -1,0 +1,10 @@
+{
+  "marketplace_operator": {
+    "name": "Marktplatzbetreiber",
+    "description": "Führt den Dienstleistungsmarktplatz: Angebote, Auftragsanfragen, Gebote, treuhänderische Bestellungen, Streitfälle, Bewertungen und Anbieterprofile."
+  },
+  "marketplace_analyst": {
+    "name": "Marktplatz-Analyst",
+    "description": "Nur-Lese-Zugriff auf Angebote, Auftragsanfragen, Gebote, treuhänderische Bestellungen, Streitfälle, Bewertungen und Anbieterprofile. Kann nichts ändern."
+  }
+}

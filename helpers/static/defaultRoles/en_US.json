@@ -1,0 +1,10 @@
+{
+  "marketplace_operator": {
+    "name": "Marketplace Operator",
+    "description": "Runs the services marketplace: listings, task requests, bids, escrowed orders, disputes, reviews, and provider profiles."
+  },
+  "marketplace_analyst": {
+    "name": "Marketplace Analyst",
+    "description": "Read-only access across listings, task requests, bids, escrowed orders, disputes, reviews, and provider profiles. Cannot change anything."
+  }
+}
