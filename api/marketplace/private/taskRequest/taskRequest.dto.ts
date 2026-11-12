@@ -46,3 +46,6 @@ export type TaskRequest = DeletedData & OwnershipData & LifeCycleData & {
 export type BuyerTaskRequest = TaskRequest & {
     bids?: Bid[];
 };
+
+/** `PUT /api/marketplace/taskRequest/createMine`: the new job and how many providers it reached (D143). */
+export type CreateMyTaskRequestResponse = {data: {_id: string; notified: number}};

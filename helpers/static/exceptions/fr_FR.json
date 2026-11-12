@@ -405,5 +405,10 @@
         "message": "Les catégories de services sont gérées par l'opérateur de la place de marché.",
         "error_code": "listing_category_operator_only",
         "status": 403
+    },
+    "task_request_open_limit": {
+        "message": "Vous avez déjà {} demandes ouvertes. Fermez-en une ou attendez qu'elle se termine avant d'en publier une autre.",
+        "error_code": "task_request_open_limit",
+        "status": 409
     }
 }
