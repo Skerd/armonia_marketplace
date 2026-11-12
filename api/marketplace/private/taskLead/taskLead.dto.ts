@@ -31,6 +31,8 @@ export type TaskLeadJob = {
         latitude?: number;
         longitude?: number;
     };
+    /** Before the award, where the job roughly is: a point moved from the real pin, shown as an area (D148). */
+    approxPoint?: {latitude: number; longitude: number};
     /** The buyer, only once the provider's quote won the job, so they can arrange the work. */
     requester?: TaskLeadClient;
     status: "open" | "closed" | "awarded";
