@@ -9,7 +9,8 @@
       },
       "TASK_REQUEST_CLOSED": {
         "title": "Demande de mission clôturée",
-        "message": "La demande de mission a été clôturée : {task}"
+        "message": "La demande de mission a été clôturée : {task}",
+        "link": "/marketplace/leads?open={leadId}"
       },
       "BID_ACCEPTED": {
         "title": "Offre acceptée",

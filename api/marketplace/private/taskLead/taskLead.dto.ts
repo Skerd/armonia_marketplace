@@ -21,13 +21,32 @@ export type TaskLeadJob = {
     /** "Up to"; absent = open budget. */
     budgetMax?: number;
     currency?: CurrencySimple;
-    /** City level only: no street, postcode or pin. */
-    address?: {country?: CountrySimple; state?: StateSimple; city?: CitySimple};
+    /** City level only; the street, postcode and pin only once the provider's quote won the job. */
+    address?: {
+        country?: CountrySimple;
+        state?: StateSimple;
+        city?: CitySimple;
+        street?: string;
+        postalCode?: string;
+        latitude?: number;
+        longitude?: number;
+    };
+    /** The buyer, only once the provider's quote won the job, so they can arrange the work. */
+    requester?: TaskLeadClient;
     status: "open" | "closed" | "awarded";
     expiresAt?: string;
     createdAt?: string;
     mainImage?: Media;
     imageGallery?: Media[];
+};
+
+/** The buyer's name and contact, shown to the provider whose quote won (D143). */
+export type TaskLeadClient = {
+    _id: string;
+    name: string;
+    surname?: string;
+    username: string;
+    phoneNumber?: string;
 };
 
 /** The quote a provider placed from the lead. */

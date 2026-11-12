@@ -9,7 +9,8 @@
       },
       "TASK_REQUEST_CLOSED": {
         "title": "Richiesta di lavoro chiusa",
-        "message": "La richiesta di lavoro è stata chiusa: {task}"
+        "message": "La richiesta di lavoro è stata chiusa: {task}",
+        "link": "/marketplace/leads?open={leadId}"
       },
       "BID_ACCEPTED": {
         "title": "Offerta accettata",

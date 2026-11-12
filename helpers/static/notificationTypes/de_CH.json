@@ -9,7 +9,8 @@
       },
       "TASK_REQUEST_CLOSED": {
         "title": "Auftragsanfrage geschlossen",
-        "message": "Auftragsanfrage wurde geschlossen: {task}"
+        "message": "Auftragsanfrage wurde geschlossen: {task}",
+        "link": "/marketplace/leads?open={leadId}"
       },
       "BID_ACCEPTED": {
         "title": "Angebot angenommen",

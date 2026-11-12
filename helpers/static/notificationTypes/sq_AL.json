@@ -9,7 +9,8 @@
       },
       "TASK_REQUEST_CLOSED": {
         "title": "Kërkesa e punës u mbyll",
-        "message": "Kërkesa e punës u mbyll: {task}"
+        "message": "Kërkesa e punës u mbyll: {task}",
+        "link": "/marketplace/leads?open={leadId}"
       },
       "BID_ACCEPTED": {
         "title": "Oferta u pranua",
