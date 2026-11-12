@@ -13,11 +13,13 @@
       },
       "BID_ACCEPTED": {
         "title": "Oferta u pranua",
-        "message": "Oferta juaj u pranua për: {task}"
+        "message": "Oferta juaj u pranua për: {task}",
+        "link": "/marketplace/leads?open={leadId}"
       },
       "BID_REJECTED": {
         "title": "Oferta u refuzua",
-        "message": "Oferta juaj u refuzua për: {task}"
+        "message": "Oferta juaj u refuzua për: {task}",
+        "link": "/marketplace/leads?open={leadId}"
       },
       "ORDER_CREATED_FROM_LISTING": {
         "title": "Porosi e re për shpalljen tuaj",

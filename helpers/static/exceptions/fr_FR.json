@@ -415,5 +415,10 @@
         "message": "Cette demande n'accepte plus de devis.",
         "error_code": "task_lead_not_open",
         "status": 409
+    },
+    "task_request_address_required": {
+        "message": "Un travail sur place demande l'adresse et un repère sur la carte, pour que les pros proches trouvent la demande.",
+        "error_code": "task_request_address_required",
+        "status": 400
     }
 }

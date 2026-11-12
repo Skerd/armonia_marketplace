@@ -415,5 +415,10 @@
         "message": "Kjo kërkesë nuk pranon më oferta.",
         "error_code": "task_lead_not_open",
         "status": 409
+    },
+    "task_request_address_required": {
+        "message": "Puna në vend kërkon adresën dhe një shenjë në hartë, që profesionistët afër ta gjejnë punën.",
+        "error_code": "task_request_address_required",
+        "status": 400
     }
 }

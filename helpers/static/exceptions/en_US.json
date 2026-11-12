@@ -415,5 +415,10 @@
         "message": "This lead is no longer open for a quote.",
         "error_code": "task_lead_not_open",
         "status": 409
+    },
+    "task_request_address_required": {
+        "message": "Work done on site needs the address and a pin on the map, so the pros nearby can find the job.",
+        "error_code": "task_request_address_required",
+        "status": 400
     }
 }

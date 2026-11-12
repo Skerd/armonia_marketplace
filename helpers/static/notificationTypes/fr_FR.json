@@ -13,11 +13,13 @@
       },
       "BID_ACCEPTED": {
         "title": "Offre acceptée",
-        "message": "Votre offre a été acceptée pour : {task}"
+        "message": "Votre offre a été acceptée pour : {task}",
+        "link": "/marketplace/leads?open={leadId}"
       },
       "BID_REJECTED": {
         "title": "Offre refusée",
-        "message": "Votre offre a été refusée pour : {task}"
+        "message": "Votre offre a été refusée pour : {task}",
+        "link": "/marketplace/leads?open={leadId}"
       },
       "ORDER_CREATED_FROM_LISTING": {
         "title": "Nouvelle commande pour votre annonce",

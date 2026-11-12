@@ -16,7 +16,7 @@ export type TaskRequest = DeletedData & OwnershipData & LifeCycleData & {
     title: string;
     description: string;
     category?: ListingCategorySimple;
-    budgetMin?: number;
+    /** "Up to"; absent = open budget. */
     budgetMax?: number;
     currency?: CurrencySimple;
     address?: {
@@ -42,9 +42,18 @@ export type TaskRequest = DeletedData & OwnershipData & LifeCycleData & {
     orders?: Order[];
 };
 
-/** Storefront account view of the caller's own task request; the single route adds its bids. */
-export type BuyerTaskRequest = TaskRequest & {
-    bids?: Bid[];
+/**
+ * A quote as its buyer sees it (D143): the pro, their company and the listing the job matched, with its rating, so
+ * quotes from different companies can be compared.
+ */
+export type BuyerJobQuote = Bid & {
+    bidderCompany?: {_id: string; name: string};
+    listing?: {_id: string; title: string; avgRating?: number; reviewCount?: number};
+};
+
+/** Storefront account view of the caller's own task request; the single route adds its quotes. */
+export type BuyerTaskRequest = Omit<TaskRequest, "bids" | "orders"> & {
+    bids?: BuyerJobQuote[];
 };
 
 /** `PUT /api/marketplace/taskRequest/createMine`: the new job and how many providers it reached (D143). */

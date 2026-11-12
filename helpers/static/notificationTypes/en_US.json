@@ -13,11 +13,13 @@
       },
       "BID_ACCEPTED": {
         "title": "Bid accepted",
-        "message": "Your bid has been accepted for: {task}"
+        "message": "Your bid has been accepted for: {task}",
+        "link": "/marketplace/leads?open={leadId}"
       },
       "BID_REJECTED": {
         "title": "Bid rejected",
-        "message": "Your bid has been rejected for: {task}"
+        "message": "Your bid has been rejected for: {task}",
+        "link": "/marketplace/leads?open={leadId}"
       },
       "ORDER_CREATED_FROM_LISTING": {
         "title": "New order for your listing",

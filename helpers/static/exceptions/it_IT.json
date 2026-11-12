@@ -415,5 +415,10 @@
         "message": "Questa richiesta non accetta più preventivi.",
         "error_code": "task_lead_not_open",
         "status": 409
+    },
+    "task_request_address_required": {
+        "message": "Un lavoro sul posto richiede l'indirizzo e un segnaposto sulla mappa, così i professionisti vicini trovano la richiesta.",
+        "error_code": "task_request_address_required",
+        "status": 400
     }
 }

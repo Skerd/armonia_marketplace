@@ -18,10 +18,11 @@ export const TaskRequestSchemaDef = {
     title: {type: "string", required: true},
     description: {type: "string", required: false},
     category: {type: "objectId", required: true},
-    budgetMin: {type: "number", required: true, min: 0},
-    budgetMax: {type: "number", required: true, min: 0},
+    /** "Up to": the most the buyer means to pay, optional (most buyers do not know a price range). */
+    budgetMax: {type: "number", required: false, min: 1},
     currency: {type: "objectId", required: true},
-    address: {type: "embedded", required: true, items: TaskRequestAddressDef},
+    /** Required for an on-site category, which is matched by its pin; a remote job needs no address (D143). */
+    address: {type: "embedded", required: false, items: TaskRequestAddressDef},
     mainImage: {type: "mediaId", required: true, publicAccess: true},
     imageGallery: {type: "mediaIdArray", required: false, publicAccess: true},
     videoGallery: {type: "mediaIdArray", required: false, publicAccess: true},

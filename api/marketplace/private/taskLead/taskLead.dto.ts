@@ -18,7 +18,7 @@ export type TaskLeadJob = {
     title: string;
     description?: string;
     category?: ListingCategorySimple;
-    budgetMin?: number;
+    /** "Up to"; absent = open budget. */
     budgetMax?: number;
     currency?: CurrencySimple;
     /** City level only: no street, postcode or pin. */

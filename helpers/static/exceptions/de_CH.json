@@ -415,5 +415,10 @@
         "message": "Für diese Anfrage kann keine Offerte mehr abgegeben werden.",
         "error_code": "task_lead_not_open",
         "status": 409
+    },
+    "task_request_address_required": {
+        "message": "Arbeiten vor Ort brauchen die Adresse und eine Markierung auf der Karte, damit Fachleute in der Nähe den Auftrag finden.",
+        "error_code": "task_request_address_required",
+        "status": 400
     }
 }
