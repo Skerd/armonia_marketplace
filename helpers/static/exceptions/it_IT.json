@@ -390,5 +390,10 @@
     "marketplace_currency_not_configured": {
         "message": "Nessuna valuta è configurata per il marketplace. Aggiungi prima una valuta.",
         "error_code": "marketplace_currency_not_configured"
+    },
+    "marketplace_unavailable": {
+        "message": "Il marketplace dei servizi non è disponibile al momento. Riprova più tardi.",
+        "error_code": "marketplace_unavailable",
+        "status": 503
     }
 }

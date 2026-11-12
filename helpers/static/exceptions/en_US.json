@@ -390,5 +390,10 @@
     "marketplace_currency_not_configured": {
         "message": "No currency is set up for the marketplace. Add a currency first.",
         "error_code": "marketplace_currency_not_configured"
+    },
+    "marketplace_unavailable": {
+        "message": "The services marketplace is not available right now. Please try again later.",
+        "error_code": "marketplace_unavailable",
+        "status": 503
     }
 }

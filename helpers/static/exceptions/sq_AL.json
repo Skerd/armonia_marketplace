@@ -390,5 +390,10 @@
     "marketplace_currency_not_configured": {
         "message": "Nuk ka asnjë monedhë të caktuar për tregun. Shtoni fillimisht një monedhë.",
         "error_code": "marketplace_currency_not_configured"
+    },
+    "marketplace_unavailable": {
+        "message": "Tregu i shërbimeve nuk është i disponueshëm tani. Ju lutemi provoni më vonë.",
+        "error_code": "marketplace_unavailable",
+        "status": 503
     }
 }

@@ -390,5 +390,10 @@
     "marketplace_currency_not_configured": {
         "message": "Für den Marktplatz ist keine Währung eingerichtet. Legen Sie zuerst eine Währung an.",
         "error_code": "marketplace_currency_not_configured"
+    },
+    "marketplace_unavailable": {
+        "message": "Der Dienstleistungsmarktplatz ist im Moment nicht verfügbar. Bitte versuchen Sie es später erneut.",
+        "error_code": "marketplace_unavailable",
+        "status": 503
     }
 }

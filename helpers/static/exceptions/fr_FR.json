@@ -390,5 +390,10 @@
     "marketplace_currency_not_configured": {
         "message": "Aucune devise n'est configurée pour la place de marché. Ajoutez d'abord une devise.",
         "error_code": "marketplace_currency_not_configured"
+    },
+    "marketplace_unavailable": {
+        "message": "La place de marché des services n'est pas disponible pour le moment. Veuillez réessayer plus tard.",
+        "error_code": "marketplace_unavailable",
+        "status": 503
     }
 }
