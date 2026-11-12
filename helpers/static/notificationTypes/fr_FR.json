@@ -4,7 +4,8 @@
     "codes": {
       "TASK_REQUEST_CREATED": {
         "title": "Nouvelle demande de mission correspondante",
-        "message": "Une nouvelle demande de mission correspondant à votre annonce a été publiée : {task}"
+        "message": "Une nouvelle demande de mission correspondant à votre annonce a été publiée : {task}",
+        "link": "/marketplace/leads?open={leadId}"
       },
       "TASK_REQUEST_CLOSED": {
         "title": "Demande de mission clôturée",

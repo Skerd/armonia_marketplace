@@ -4,7 +4,8 @@
     "codes": {
       "TASK_REQUEST_CREATED": {
         "title": "Neue passende Auftragsanfrage",
-        "message": "Eine neue Auftragsanfrage passend zu Ihrem Angebot wurde veröffentlicht: {task}"
+        "message": "Eine neue Auftragsanfrage passend zu Ihrem Angebot wurde veröffentlicht: {task}",
+        "link": "/marketplace/leads?open={leadId}"
       },
       "TASK_REQUEST_CLOSED": {
         "title": "Auftragsanfrage geschlossen",

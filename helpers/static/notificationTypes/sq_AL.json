@@ -4,7 +4,8 @@
     "codes": {
       "TASK_REQUEST_CREATED": {
         "title": "Kërkesë e re pune që përputhet",
-        "message": "U publikua një kërkesë e re pune që përputhet me shpalljen tuaj: {task}"
+        "message": "U publikua një kërkesë e re pune që përputhet me shpalljen tuaj: {task}",
+        "link": "/marketplace/leads?open={leadId}"
       },
       "TASK_REQUEST_CLOSED": {
         "title": "Kërkesa e punës u mbyll",

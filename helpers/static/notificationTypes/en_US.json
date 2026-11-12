@@ -4,7 +4,8 @@
     "codes": {
       "TASK_REQUEST_CREATED": {
         "title": "New matching task request",
-        "message": "A new task request matching your listing has been posted: {task}"
+        "message": "A new task request matching your listing has been posted: {task}",
+        "link": "/marketplace/leads?open={leadId}"
       },
       "TASK_REQUEST_CLOSED": {
         "title": "Task request closed",

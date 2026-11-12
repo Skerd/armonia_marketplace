@@ -410,5 +410,10 @@
         "message": "Vous avez déjà {} demandes ouvertes. Fermez-en une ou attendez qu'elle se termine avant d'en publier une autre.",
         "error_code": "task_request_open_limit",
         "status": 409
+    },
+    "task_lead_not_open": {
+        "message": "Cette demande n'accepte plus de devis.",
+        "error_code": "task_lead_not_open",
+        "status": 409
     }
 }

@@ -410,5 +410,10 @@
         "message": "Sie haben bereits {} offene Aufträge. Schliessen Sie einen oder warten Sie, bis er endet, bevor Sie einen neuen ausschreiben.",
         "error_code": "task_request_open_limit",
         "status": 409
+    },
+    "task_lead_not_open": {
+        "message": "Für diese Anfrage kann keine Offerte mehr abgegeben werden.",
+        "error_code": "task_lead_not_open",
+        "status": 409
     }
 }

@@ -410,5 +410,10 @@
         "message": "You already have {} open jobs. Close one or wait for it to end before posting another.",
         "error_code": "task_request_open_limit",
         "status": 409
+    },
+    "task_lead_not_open": {
+        "message": "This lead is no longer open for a quote.",
+        "error_code": "task_lead_not_open",
+        "status": 409
     }
 }

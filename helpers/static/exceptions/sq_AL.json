@@ -410,5 +410,10 @@
         "message": "Keni tashmë {} punë të hapura. Mbyllni një ose prisni të përfundojë para se të publikoni një tjetër.",
         "error_code": "task_request_open_limit",
         "status": 409
+    },
+    "task_lead_not_open": {
+        "message": "Kjo kërkesë nuk pranon më oferta.",
+        "error_code": "task_lead_not_open",
+        "status": 409
     }
 }
