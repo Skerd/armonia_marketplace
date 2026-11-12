@@ -5,6 +5,7 @@
  */
 
 import type {ListingPricingType} from "../../private/listing/listing.schema-def";
+import type {ListingCategoryDelivery} from "../../private/listingCategory/listingCategory.schema-def";
 import type {PortalCurrency, PortalSeller} from "../../../../../core/api/portal/public/portal/portal.dto";
 
 export type ShopPlace = {
@@ -25,6 +26,8 @@ export type ShopListingCategory = {
     slug: string;
     parent?: string;
     order?: number;
+    /** On-site work is matched by distance; remote work anywhere (D143). */
+    delivery: ListingCategoryDelivery;
     /** Active listings filed directly under this category (children not included). */
     listingCount: number;
 };

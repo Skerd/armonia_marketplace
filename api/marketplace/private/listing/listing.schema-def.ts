@@ -24,6 +24,16 @@ export const ListingSchemaDef = {
             city: {type: "objectId", required: false},
         }
     },
+    /** On-site work only: the pin the provider works from and how far they travel (D143). */
+    serviceArea: {
+        type: "embedded",
+        required: false,
+        items: {
+            latitude: {type: "number", required: true, min: -90, max: 90},
+            longitude: {type: "number", required: true, min: -180, max: 180},
+            radiusKm: {type: "number", required: true, min: 1, max: 300},
+        }
+    },
     mainImage: {type: "mediaId", required: true, publicAccess: true},
     imageGallery: {type: "mediaIdArray", required: false, publicAccess: true},
     videoGallery: {type: "mediaIdArray", required: false, publicAccess: true},

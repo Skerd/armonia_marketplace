@@ -395,5 +395,15 @@
         "message": "Il marketplace dei servizi non è disponibile al momento. Riprova più tardi.",
         "error_code": "marketplace_unavailable",
         "status": 503
+    },
+    "listing_service_area_required": {
+        "message": "I servizi a domicilio richiedono una zona di servizio: posiziona un segnaposto e indica fin dove ti sposti.",
+        "error_code": "listing_service_area_required",
+        "status": 400
+    },
+    "listing_category_operator_only": {
+        "message": "Le categorie di servizi sono gestite dall'operatore del marketplace.",
+        "error_code": "listing_category_operator_only",
+        "status": 403
     }
 }

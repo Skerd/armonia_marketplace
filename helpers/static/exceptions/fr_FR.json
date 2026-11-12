@@ -395,5 +395,15 @@
         "message": "La place de marché des services n'est pas disponible pour le moment. Veuillez réessayer plus tard.",
         "error_code": "marketplace_unavailable",
         "status": 503
+    },
+    "listing_service_area_required": {
+        "message": "Les services sur place ont besoin d'une zone d'intervention : placez un repère et indiquez jusqu'où vous vous déplacez.",
+        "error_code": "listing_service_area_required",
+        "status": 400
+    },
+    "listing_category_operator_only": {
+        "message": "Les catégories de services sont gérées par l'opérateur de la place de marché.",
+        "error_code": "listing_category_operator_only",
+        "status": 403
     }
 }

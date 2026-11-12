@@ -395,5 +395,15 @@
         "message": "Der Dienstleistungsmarktplatz ist im Moment nicht verfügbar. Bitte versuchen Sie es später erneut.",
         "error_code": "marketplace_unavailable",
         "status": 503
+    },
+    "listing_service_area_required": {
+        "message": "Dienstleistungen vor Ort brauchen ein Einsatzgebiet: Setzen Sie eine Markierung und geben Sie an, wie weit Sie fahren.",
+        "error_code": "listing_service_area_required",
+        "status": 400
+    },
+    "listing_category_operator_only": {
+        "message": "Die Dienstleistungskategorien verwaltet der Betreiber des Marktplatzes.",
+        "error_code": "listing_category_operator_only",
+        "status": 403
     }
 }

@@ -395,5 +395,15 @@
         "message": "The services marketplace is not available right now. Please try again later.",
         "error_code": "marketplace_unavailable",
         "status": 503
+    },
+    "listing_service_area_required": {
+        "message": "On-site services need a service area: drop a pin and say how far you travel.",
+        "error_code": "listing_service_area_required",
+        "status": 400
+    },
+    "listing_category_operator_only": {
+        "message": "Service categories are managed by the marketplace operator.",
+        "error_code": "listing_category_operator_only",
+        "status": 403
     }
 }

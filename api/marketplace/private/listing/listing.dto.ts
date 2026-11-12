@@ -30,6 +30,7 @@ export type Listing = DeletedData & OwnershipData & LifeCycleData & {
         state?: StateSimple;
         city?: CitySimple;
     };
+    serviceArea?: {latitude: number; longitude: number; radiusKm: number};
     status?: string;
     mainImage?: Media;
     imageGallery?: Media[];

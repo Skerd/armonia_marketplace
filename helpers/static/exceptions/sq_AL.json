@@ -395,5 +395,15 @@
         "message": "Tregu i shërbimeve nuk është i disponueshëm tani. Ju lutemi provoni më vonë.",
         "error_code": "marketplace_unavailable",
         "status": 503
+    },
+    "listing_service_area_required": {
+        "message": "Shërbimet në vend kanë nevojë për një zonë shërbimi: vendosni një pikë në hartë dhe tregoni sa larg udhëtoni.",
+        "error_code": "listing_service_area_required",
+        "status": 400
+    },
+    "listing_category_operator_only": {
+        "message": "Kategoritë e shërbimeve menaxhohen nga operatori i tregut.",
+        "error_code": "listing_category_operator_only",
+        "status": 403
     }
 }
