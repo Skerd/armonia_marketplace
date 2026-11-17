@@ -37,7 +37,8 @@
       },
       "ORDER_CANCELLED": {
         "title": "Dienstleistungsauftrag storniert",
-        "message": "Auftrag wurde storniert: {order}"
+        "message": "Auftrag wurde storniert: {order}",
+        "link": "/marketplace/orders?open={providerOrderId}"
       },
       "ORDER_EXTENDED": {
         "title": "Liefertermin verlängert",
@@ -64,15 +65,18 @@
       },
       "DISPUTE_OPENED": {
         "title": "Streitfall eröffnet",
-        "message": "Für den Auftrag wurde ein Streitfall eröffnet: {order}"
+        "message": "Für den Auftrag wurde ein Streitfall eröffnet: {order}",
+        "link": "/marketplace/disputes?open={providerDisputeId}"
       },
       "DISPUTE_RESOLVED": {
         "title": "Streitfall gelöst",
-        "message": "Der Streitfall zum Auftrag {order} wurde gelöst; der Auftrag ist abgeschlossen"
+        "message": "Der Streitfall zum Auftrag {order} wurde gelöst; der Auftrag ist abgeschlossen",
+        "link": "/marketplace/disputes?open={providerDisputeId}"
       },
       "DISPUTE_CLOSED": {
         "title": "Streitfall geschlossen",
-        "message": "Der Streitfall zum Auftrag {order} wurde geschlossen; der Auftrag ist storniert"
+        "message": "Der Streitfall zum Auftrag {order} wurde geschlossen; der Auftrag ist storniert",
+        "link": "/marketplace/disputes?open={providerDisputeId}"
       }
     }
   }

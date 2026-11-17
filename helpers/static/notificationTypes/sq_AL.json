@@ -37,7 +37,8 @@
       },
       "ORDER_CANCELLED": {
         "title": "Porosia e shërbimit u anulua",
-        "message": "Porosia u anulua: {order}"
+        "message": "Porosia u anulua: {order}",
+        "link": "/marketplace/orders?open={providerOrderId}"
       },
       "ORDER_EXTENDED": {
         "title": "Afati i dorëzimit u zgjat",
@@ -64,15 +65,18 @@
       },
       "DISPUTE_OPENED": {
         "title": "Mosmarrëveshja u hap",
-        "message": "U hap një mosmarrëveshje për porosinë: {order}"
+        "message": "U hap një mosmarrëveshje për porosinë: {order}",
+        "link": "/marketplace/disputes?open={providerDisputeId}"
       },
       "DISPUTE_RESOLVED": {
         "title": "Mosmarrëveshja u zgjidh",
-        "message": "Mosmarrëveshja për porosinë {order} u zgjidh; porosia përfundoi"
+        "message": "Mosmarrëveshja për porosinë {order} u zgjidh; porosia përfundoi",
+        "link": "/marketplace/disputes?open={providerDisputeId}"
       },
       "DISPUTE_CLOSED": {
         "title": "Mosmarrëveshja u mbyll",
-        "message": "Mosmarrëveshja për porosinë {order} u mbyll; porosia u anulua"
+        "message": "Mosmarrëveshja për porosinë {order} u mbyll; porosia u anulua",
+        "link": "/marketplace/disputes?open={providerDisputeId}"
       }
     }
   }

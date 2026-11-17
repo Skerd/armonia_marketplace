@@ -37,7 +37,8 @@
       },
       "ORDER_CANCELLED": {
         "title": "Service order cancelled",
-        "message": "Order has been cancelled: {order}"
+        "message": "Order has been cancelled: {order}",
+        "link": "/marketplace/orders?open={providerOrderId}"
       },
       "ORDER_EXTENDED": {
         "title": "Delivery deadline extended",
@@ -64,15 +65,18 @@
       },
       "DISPUTE_OPENED": {
         "title": "Dispute opened",
-        "message": "A dispute has been opened on order: {order}"
+        "message": "A dispute has been opened on order: {order}",
+        "link": "/marketplace/disputes?open={providerDisputeId}"
       },
       "DISPUTE_RESOLVED": {
         "title": "Dispute resolved",
-        "message": "The dispute on order {order} was resolved; the order is completed"
+        "message": "The dispute on order {order} was resolved; the order is completed",
+        "link": "/marketplace/disputes?open={providerDisputeId}"
       },
       "DISPUTE_CLOSED": {
         "title": "Dispute closed",
-        "message": "The dispute on order {order} was closed; the order is cancelled"
+        "message": "The dispute on order {order} was closed; the order is cancelled",
+        "link": "/marketplace/disputes?open={providerDisputeId}"
       }
     }
   }

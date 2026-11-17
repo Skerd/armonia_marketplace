@@ -37,7 +37,8 @@
       },
       "ORDER_CANCELLED": {
         "title": "Ordine di servizio annullato",
-        "message": "L'ordine è stato annullato: {order}"
+        "message": "L'ordine è stato annullato: {order}",
+        "link": "/marketplace/orders?open={providerOrderId}"
       },
       "ORDER_EXTENDED": {
         "title": "Scadenza di consegna prorogata",
@@ -64,15 +65,18 @@
       },
       "DISPUTE_OPENED": {
         "title": "Controversia aperta",
-        "message": "È stata aperta una controversia sull'ordine: {order}"
+        "message": "È stata aperta una controversia sull'ordine: {order}",
+        "link": "/marketplace/disputes?open={providerDisputeId}"
       },
       "DISPUTE_RESOLVED": {
         "title": "Controversia risolta",
-        "message": "La controversia sull'ordine {order} è stata risolta; l'ordine è completato"
+        "message": "La controversia sull'ordine {order} è stata risolta; l'ordine è completato",
+        "link": "/marketplace/disputes?open={providerDisputeId}"
       },
       "DISPUTE_CLOSED": {
         "title": "Controversia chiusa",
-        "message": "La controversia sull'ordine {order} è stata chiusa; l'ordine è annullato"
+        "message": "La controversia sull'ordine {order} è stata chiusa; l'ordine è annullato",
+        "link": "/marketplace/disputes?open={providerDisputeId}"
       }
     }
   }
