@@ -24,7 +24,8 @@
       },
       "ORDER_CREATED_FROM_LISTING": {
         "title": "New order for your listing",
-        "message": "New order received for your listing: {listing}"
+        "message": "New order received for your listing: {listing}",
+        "link": "/marketplace/orders?open={orderId}"
       },
       "ORDER_ACCEPTED": {
         "title": "Service order accepted",
@@ -48,15 +49,18 @@
       },
       "ORDER_DELIVERY_ACCEPTED": {
         "title": "Delivery accepted",
-        "message": "Delivery accepted! Order completed: {order}"
+        "message": "Delivery accepted! Order completed: {order}",
+        "link": "/marketplace/orders?open={orderId}"
       },
       "ORDER_REVISION_REQUESTED": {
         "title": "Revision requested",
-        "message": "Revision requested for order: {order}"
+        "message": "Revision requested for order: {order}",
+        "link": "/marketplace/orders?open={orderId}"
       },
       "ORDER_MILESTONE_RELEASED": {
         "title": "Milestone released",
-        "message": "Milestone \"{milestone}\" released for order: {order}"
+        "message": "Milestone \"{milestone}\" released for order: {order}",
+        "link": "/marketplace/orders?open={orderId}"
       },
       "DISPUTE_OPENED": {
         "title": "Dispute opened",

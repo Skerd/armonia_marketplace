@@ -24,7 +24,8 @@
       },
       "ORDER_CREATED_FROM_LISTING": {
         "title": "Porosi e re për shpalljen tuaj",
-        "message": "U mor një porosi e re për shpalljen tuaj: {listing}"
+        "message": "U mor një porosi e re për shpalljen tuaj: {listing}",
+        "link": "/marketplace/orders?open={orderId}"
       },
       "ORDER_ACCEPTED": {
         "title": "Porosia e shërbimit u pranua",
@@ -48,15 +49,18 @@
       },
       "ORDER_DELIVERY_ACCEPTED": {
         "title": "Dorëzimi u pranua",
-        "message": "Dorëzimi u pranua! Porosia përfundoi: {order}"
+        "message": "Dorëzimi u pranua! Porosia përfundoi: {order}",
+        "link": "/marketplace/orders?open={orderId}"
       },
       "ORDER_REVISION_REQUESTED": {
         "title": "U kërkua rishikim",
-        "message": "U kërkua rishikim për porosinë: {order}"
+        "message": "U kërkua rishikim për porosinë: {order}",
+        "link": "/marketplace/orders?open={orderId}"
       },
       "ORDER_MILESTONE_RELEASED": {
         "title": "Faza u lirua",
-        "message": "Faza \"{milestone}\" u lirua për porosinë: {order}"
+        "message": "Faza \"{milestone}\" u lirua për porosinë: {order}",
+        "link": "/marketplace/orders?open={orderId}"
       },
       "DISPUTE_OPENED": {
         "title": "Mosmarrëveshja u hap",

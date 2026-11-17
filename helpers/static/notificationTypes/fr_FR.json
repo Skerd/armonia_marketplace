@@ -24,7 +24,8 @@
       },
       "ORDER_CREATED_FROM_LISTING": {
         "title": "Nouvelle commande pour votre annonce",
-        "message": "Nouvelle commande reçue pour votre annonce : {listing}"
+        "message": "Nouvelle commande reçue pour votre annonce : {listing}",
+        "link": "/marketplace/orders?open={orderId}"
       },
       "ORDER_ACCEPTED": {
         "title": "Commande de service acceptée",
@@ -48,15 +49,18 @@
       },
       "ORDER_DELIVERY_ACCEPTED": {
         "title": "Livraison acceptée",
-        "message": "Livraison acceptée ! Commande terminée : {order}"
+        "message": "Livraison acceptée ! Commande terminée : {order}",
+        "link": "/marketplace/orders?open={orderId}"
       },
       "ORDER_REVISION_REQUESTED": {
         "title": "Révision demandée",
-        "message": "Révision demandée pour la commande : {order}"
+        "message": "Révision demandée pour la commande : {order}",
+        "link": "/marketplace/orders?open={orderId}"
       },
       "ORDER_MILESTONE_RELEASED": {
         "title": "Jalon libéré",
-        "message": "Jalon « {milestone} » libéré pour la commande : {order}"
+        "message": "Jalon « {milestone} » libéré pour la commande : {order}",
+        "link": "/marketplace/orders?open={orderId}"
       },
       "DISPUTE_OPENED": {
         "title": "Litige ouvert",

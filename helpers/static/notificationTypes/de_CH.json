@@ -24,7 +24,8 @@
       },
       "ORDER_CREATED_FROM_LISTING": {
         "title": "Neuer Auftrag für Ihr Angebot",
-        "message": "Neuer Auftrag für Ihr Angebot eingegangen: {listing}"
+        "message": "Neuer Auftrag für Ihr Angebot eingegangen: {listing}",
+        "link": "/marketplace/orders?open={orderId}"
       },
       "ORDER_ACCEPTED": {
         "title": "Dienstleistungsauftrag angenommen",
@@ -48,15 +49,18 @@
       },
       "ORDER_DELIVERY_ACCEPTED": {
         "title": "Lieferung angenommen",
-        "message": "Lieferung angenommen! Auftrag abgeschlossen: {order}"
+        "message": "Lieferung angenommen! Auftrag abgeschlossen: {order}",
+        "link": "/marketplace/orders?open={orderId}"
       },
       "ORDER_REVISION_REQUESTED": {
         "title": "Überarbeitung angefordert",
-        "message": "Überarbeitung angefordert für Auftrag: {order}"
+        "message": "Überarbeitung angefordert für Auftrag: {order}",
+        "link": "/marketplace/orders?open={orderId}"
       },
       "ORDER_MILESTONE_RELEASED": {
         "title": "Meilenstein freigegeben",
-        "message": "Meilenstein «{milestone}» freigegeben für Auftrag: {order}"
+        "message": "Meilenstein «{milestone}» freigegeben für Auftrag: {order}",
+        "link": "/marketplace/orders?open={orderId}"
       },
       "DISPUTE_OPENED": {
         "title": "Streitfall eröffnet",
