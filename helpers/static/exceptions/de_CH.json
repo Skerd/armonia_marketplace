@@ -312,7 +312,7 @@
         "error_code": "add_on_currency_mismatch"
     },
     "bid_already_submitted": {
-        "message": "Sie haben bereits ein offenes Angebot für diese Ausschreibung abgegeben.",
+        "message": "Sie oder Ihre Firma haben bereits eine offene Offerte für diese Ausschreibung.",
         "error_code": "bid_already_submitted"
     },
     "bid_not_pending": {
@@ -420,5 +420,10 @@
         "message": "Arbeiten vor Ort brauchen die Adresse und eine Markierung auf der Karte, damit Fachleute in der Nähe den Auftrag finden.",
         "error_code": "task_request_address_required",
         "status": 400
+    },
+    "task_board_bidder_not_allowed": {
+        "message": "Nur eine Firma mit Dienstleistungen auf dem Marktplatz kann von der Ausschreibungsbörse aus offerieren.",
+        "error_code": "task_board_bidder_not_allowed",
+        "status": 403
     }
 }

@@ -312,7 +312,7 @@
         "error_code": "add_on_currency_mismatch"
     },
     "bid_already_submitted": {
-        "message": "Hai già un'offerta in attesa per questa richiesta.",
+        "message": "Tu o la tua azienda avete già un'offerta in attesa per questa richiesta.",
         "error_code": "bid_already_submitted"
     },
     "bid_not_pending": {
@@ -420,5 +420,10 @@
         "message": "Un lavoro sul posto richiede l'indirizzo e un segnaposto sulla mappa, così i professionisti vicini trovano la richiesta.",
         "error_code": "task_request_address_required",
         "status": 400
+    },
+    "task_board_bidder_not_allowed": {
+        "message": "Solo un'azienda con servizi sul marketplace può fare un'offerta dalla bacheca delle richieste.",
+        "error_code": "task_board_bidder_not_allowed",
+        "status": 403
     }
 }

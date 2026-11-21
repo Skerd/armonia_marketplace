@@ -6,7 +6,7 @@ import type {StateSimple} from "../../../../../core/dto/state.dto";
 import type {CitySimple} from "../../../../../core/dto/city.dto";
 import type {SimpleUser} from "../../../../../core/dto/user.dto";
 import type {ListingCategorySimple} from "../../../../dto/listingCategory.dto";
-import type {TaskLeadStatus} from "./taskLead.schema-def";
+import type {TaskLeadOrigin, TaskLeadStatus} from "./taskLead.schema-def";
 
 /**
  * The job a lead points at, as its provider sees it before the award (D143): where (city level only), what, the
@@ -65,7 +65,10 @@ export type TaskLead = DeletedData & OwnershipData & LifeCycleData & {
     _id: string;
     name: string;
     status: TaskLeadStatus;
+    /** Matched to the provider, or quoted from the task board (D172). */
+    origin: TaskLeadOrigin;
     provider?: SimpleUser;
+    /** The provider's listing that matched; a board lead has none. */
     listing?: {_id: string; title: string};
     /** Distance from the job's pin to the matched listing's pin; absent for online work. */
     distanceKm?: number;

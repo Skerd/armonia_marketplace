@@ -312,7 +312,7 @@
         "error_code": "add_on_currency_mismatch"
     },
     "bid_already_submitted": {
-        "message": "You already have a pending bid on this task request.",
+        "message": "You or your company already have a pending quote on this task request.",
         "error_code": "bid_already_submitted"
     },
     "bid_not_pending": {
@@ -420,5 +420,10 @@
         "message": "Work done on site needs the address and a pin on the map, so the pros nearby can find the job.",
         "error_code": "task_request_address_required",
         "status": 400
+    },
+    "task_board_bidder_not_allowed": {
+        "message": "Only a company with services on the marketplace can quote from the task board.",
+        "error_code": "task_board_bidder_not_allowed",
+        "status": 403
     }
 }

@@ -312,7 +312,7 @@
         "error_code": "add_on_currency_mismatch"
     },
     "bid_already_submitted": {
-        "message": "Ju keni tashmë një ofertë në pritje për këtë kërkesë.",
+        "message": "Ju ose kompania juaj keni tashmë një ofertë në pritje për këtë kërkesë.",
         "error_code": "bid_already_submitted"
     },
     "bid_not_pending": {
@@ -420,5 +420,10 @@
         "message": "Puna në vend kërkon adresën dhe një shenjë në hartë, që profesionistët afër ta gjejnë punën.",
         "error_code": "task_request_address_required",
         "status": 400
+    },
+    "task_board_bidder_not_allowed": {
+        "message": "Vetëm një kompani me shërbime në treg mund të bëjë ofertë nga tabela e kërkesave.",
+        "error_code": "task_board_bidder_not_allowed",
+        "status": 403
     }
 }
