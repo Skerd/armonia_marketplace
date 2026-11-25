@@ -77,6 +77,11 @@
         "title": "Dispute closed",
         "message": "The dispute on order {order} was closed; the order is cancelled",
         "link": "/marketplace/disputes?open={providerDisputeId}"
+      },
+      "DISPUTE_TO_DECIDE": {
+        "title": "Dispute to decide",
+        "message": "A dispute on order {order} at {company} waits for the marketplace's decision",
+        "link": "/marketplace/disputes?open={disputeId}"
       }
     }
   }

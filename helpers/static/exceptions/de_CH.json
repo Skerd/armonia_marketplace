@@ -75,33 +75,9 @@
         "message": "Nur der Kunde, der den Auftrag erteilt hat, kann eine Bewertung hinterlassen.",
         "error_code": "only_customer_can_review"
     },
-    "only_admin_can_delete_review": {
-        "message": "Nur ein Administrator kann eine Produktbewertung löschen.",
-        "error_code": "only_admin_can_delete_review"
-    },
     "order_not_pending": {
         "message": "Nur ausstehende Bestellungen können bestätigt werden.",
         "error_code": "order_not_pending"
-    },
-    "already_flagged": {
-        "message": "Dieses Inserat wurde bereits gemeldet.",
-        "error_code": "already_flagged"
-    },
-    "listing_flag_cannot_dismiss_in_current_status": {
-        "message": "Nur hängige Inserat-Meldungen können verworfen werden.",
-        "error_code": "listing_flag_cannot_dismiss_in_current_status"
-    },
-    "listing_flag_cannot_edit_in_current_status": {
-        "message": "Nur hängige Inserat-Meldungen können bearbeitet werden.",
-        "error_code": "listing_flag_cannot_edit_in_current_status"
-    },
-    "listing_flag_cannot_resolve_in_current_status": {
-        "message": "Nur hängige Inserat-Meldungen können gelöst werden.",
-        "error_code": "listing_flag_cannot_resolve_in_current_status"
-    },
-    "listing_flag_deleted": {
-        "message": "Diese Inserat-Meldung wurde gelöscht.",
-        "error_code": "listing_flag_deleted"
     },
     "bid_not_found_or_already_processed": {
         "message": "Angebot nicht gefunden oder bereits verarbeitet.",
@@ -162,10 +138,6 @@
     "no_pending_delivery": {
         "message": "Für diesen Auftrag gibt es keine hängige Lieferung.",
         "error_code": "no_pending_delivery"
-    },
-    "only_admin_can_update_dispute": {
-        "message": "Nur ein Administrator kann einen Streitfall aktualisieren.",
-        "error_code": "only_admin_can_update_dispute"
     },
     "only_customer_can_accept_delivery": {
         "message": "Nur der Kunde kann die Lieferung annehmen.",
@@ -424,6 +396,11 @@
     "task_board_bidder_not_allowed": {
         "message": "Nur eine Firma mit Dienstleistungen auf dem Marktplatz kann von der Ausschreibungsbörse aus offerieren.",
         "error_code": "task_board_bidder_not_allowed",
+        "status": 403
+    },
+    "dispute_operator_only": {
+        "message": "Über Streitfälle entscheidet nur der Marktplatz: Die Administratoren des Betreibers prüfen, entscheiden, schliessen oder entfernen sie.",
+        "error_code": "dispute_operator_only",
         "status": 403
     }
 }

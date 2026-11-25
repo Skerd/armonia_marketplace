@@ -33,6 +33,8 @@ export type TaskRequest = DeletedData & OwnershipData & LifeCycleData & {
     mainImage?: Media;
     imageGallery?: Media[];
     videoGallery?: Media[];
+    /** Hidden from the public by the platform after a report (D191); its staff still see it. */
+    hiddenByPlatform?: boolean;
     bidCount?: number;
     /**
      * Its bids and the order it led to, newest first, on the panel single read only (task request hub); each list is

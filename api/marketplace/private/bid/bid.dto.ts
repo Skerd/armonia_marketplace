@@ -15,4 +15,6 @@ export type Bid = OwnershipData & DeletedData & LifeCycleData & {
     proposal: string;
     deliveryDays: number;
     status: BidStatus;
+    /** Hidden from the public by the platform after a report (D191); its staff still see it. */
+    hiddenByPlatform?: boolean;
 };

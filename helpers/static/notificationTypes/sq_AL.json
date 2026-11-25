@@ -77,6 +77,11 @@
         "title": "Mosmarrëveshja u mbyll",
         "message": "Mosmarrëveshja për porosinë {order} u mbyll; porosia u anulua",
         "link": "/marketplace/disputes?open={providerDisputeId}"
+      },
+      "DISPUTE_TO_DECIDE": {
+        "title": "Mosmarrëveshje për t'u vendosur",
+        "message": "Një mosmarrëveshje për porosinë {order} te {company} pret vendimin e tregut",
+        "link": "/marketplace/disputes?open={disputeId}"
       }
     }
   }

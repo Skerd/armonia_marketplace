@@ -77,6 +77,11 @@
         "title": "Litige clos",
         "message": "Le litige sur la commande {order} a été clos ; la commande est annulée",
         "link": "/marketplace/disputes?open={providerDisputeId}"
+      },
+      "DISPUTE_TO_DECIDE": {
+        "title": "Litige à trancher",
+        "message": "Un litige sur la commande {order} chez {company} attend la décision de la place de marché",
+        "link": "/marketplace/disputes?open={disputeId}"
       }
     }
   }

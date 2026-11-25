@@ -75,33 +75,9 @@
         "message": "Seul le client ayant passé la commande peut laisser un avis.",
         "error_code": "only_customer_can_review"
     },
-    "only_admin_can_delete_review": {
-        "message": "Seul un administrateur peut supprimer un avis produit.",
-        "error_code": "only_admin_can_delete_review"
-    },
     "order_not_pending": {
         "message": "Seules les commandes en attente peuvent être confirmées.",
         "error_code": "order_not_pending"
-    },
-    "already_flagged": {
-        "message": "Cette annonce a déjà été signalée.",
-        "error_code": "already_flagged"
-    },
-    "listing_flag_cannot_dismiss_in_current_status": {
-        "message": "Seuls les signalements d'annonce en attente peuvent être rejetés.",
-        "error_code": "listing_flag_cannot_dismiss_in_current_status"
-    },
-    "listing_flag_cannot_edit_in_current_status": {
-        "message": "Seuls les signalements d'annonce en attente peuvent être modifiés.",
-        "error_code": "listing_flag_cannot_edit_in_current_status"
-    },
-    "listing_flag_cannot_resolve_in_current_status": {
-        "message": "Seuls les signalements d'annonce en attente peuvent être résolus.",
-        "error_code": "listing_flag_cannot_resolve_in_current_status"
-    },
-    "listing_flag_deleted": {
-        "message": "Ce signalement d'annonce a été supprimé.",
-        "error_code": "listing_flag_deleted"
     },
     "bid_not_found_or_already_processed": {
         "message": "Offre introuvable ou déjà traitée.",
@@ -162,10 +138,6 @@
     "no_pending_delivery": {
         "message": "Il n'y a aucune livraison en attente pour cette commande.",
         "error_code": "no_pending_delivery"
-    },
-    "only_admin_can_update_dispute": {
-        "message": "Seul un administrateur peut mettre à jour un litige.",
-        "error_code": "only_admin_can_update_dispute"
     },
     "only_customer_can_accept_delivery": {
         "message": "Seul le client peut accepter la livraison.",
@@ -424,6 +396,11 @@
     "task_board_bidder_not_allowed": {
         "message": "Seule une entreprise qui propose des services sur la place de marché peut faire une offre depuis le tableau des demandes.",
         "error_code": "task_board_bidder_not_allowed",
+        "status": 403
+    },
+    "dispute_operator_only": {
+        "message": "Seule la place de marché tranche les litiges : les administrateurs de l'opérateur les examinent, les règlent, les clôturent ou les suppriment.",
+        "error_code": "dispute_operator_only",
         "status": 403
     }
 }

@@ -77,6 +77,11 @@
         "title": "Streitfall geschlossen",
         "message": "Der Streitfall zum Auftrag {order} wurde geschlossen; der Auftrag ist storniert",
         "link": "/marketplace/disputes?open={providerDisputeId}"
+      },
+      "DISPUTE_TO_DECIDE": {
+        "title": "Streitfall zu entscheiden",
+        "message": "Ein Streitfall zum Auftrag {order} bei {company} wartet auf den Entscheid des Marktplatzes",
+        "link": "/marketplace/disputes?open={disputeId}"
       }
     }
   }

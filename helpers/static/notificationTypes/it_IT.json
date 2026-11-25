@@ -77,6 +77,11 @@
         "title": "Controversia chiusa",
         "message": "La controversia sull'ordine {order} è stata chiusa; l'ordine è annullato",
         "link": "/marketplace/disputes?open={providerDisputeId}"
+      },
+      "DISPUTE_TO_DECIDE": {
+        "title": "Controversia da decidere",
+        "message": "Una controversia sull'ordine {order} presso {company} attende la decisione del marketplace",
+        "link": "/marketplace/disputes?open={disputeId}"
       }
     }
   }

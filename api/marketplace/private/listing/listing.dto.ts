@@ -12,7 +12,6 @@ import type {ListingPackage} from "../listingPackage/listingPackage.dto";
 import type {Order} from "../order/order.dto";
 import type {Booking} from "../booking/booking.dto";
 import type {Review} from "../review/review.dto";
-import type {ListingFlag} from "../listingFlag/listingFlag.dto";
 
 export type Listing = DeletedData & OwnershipData & LifeCycleData & {
     _id: string;
@@ -41,6 +40,8 @@ export type Listing = DeletedData & OwnershipData & LifeCycleData & {
     promotions?: PromotionSimple[];
     avgRating?: number;
     reviewCount?: number;
+    /** Hidden from the public by the platform after a report (D191); its staff still see it. */
+    hiddenByPlatform?: boolean;
     listingAddOns?: ListingAddOn[];
     listingPackages?: ListingPackage[];
     /**
@@ -50,6 +51,4 @@ export type Listing = DeletedData & OwnershipData & LifeCycleData & {
     orders?: Order[];
     bookings?: Booking[];
     reviews?: Review[];
-    /** Reports against the listing (all for an admin, else the caller's own). */
-    flags?: ListingFlag[];
 };

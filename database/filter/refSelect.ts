@@ -10,7 +10,6 @@ export const MARKETPLACE_REF_SELECTS: Record<string, RefSelectConfig> = {
     Listing: {apiUrl: "/api/marketplace/listing/select"},
     ListingAddOn: {apiUrl: "/api/marketplace/listingAddOn/select"},
     ListingCategory: {apiUrl: "/api/marketplace/listingCategory/select"},
-    ListingFlag: {apiUrl: "/api/marketplace/listingFlag/select"},
     ListingPackage: {apiUrl: "/api/marketplace/listingPackage/select"},
     MarketplaceBid: {apiUrl: "/api/marketplace/bid/select"},
     Order: {apiUrl: "/api/marketplace/order/select"},
