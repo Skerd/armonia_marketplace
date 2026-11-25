@@ -1,3 +1,4 @@
+import type {CompanyBankAccount} from "../../../../../core/api/company/private/company/company.dto";
 import type {DeletedData, OwnershipData, LifeCycleData, TableResponse} from "../../../../../core/types/shared.types";
 import type {CurrencySimple} from "../../../../../core/dto/currency.dto";
 import type {SimpleUser} from "../../../../../core/dto/user.dto";
@@ -58,4 +59,9 @@ export type BuyerServiceOrder = Order & {
     providerAvailability?: ProviderAvailability;
     /** Stripe PaymentIntent client secret for an unpaid escrow hold (pay after provider accept). */
     escrowClientSecret?: string;
+    /**
+     * Single route only, while card payments are off (D190): nothing is held, the buyer pays the provider directly, to
+     * this bank account when the provider's company has one.
+     */
+    paysProviderDirectly?: {bankAccount?: CompanyBankAccount};
 };
