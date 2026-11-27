@@ -373,11 +373,6 @@
         "error_code": "listing_service_area_required",
         "status": 400
     },
-    "listing_category_operator_only": {
-        "message": "Service categories are managed by the marketplace operator.",
-        "error_code": "listing_category_operator_only",
-        "status": 403
-    },
     "task_request_open_limit": {
         "message": "You already have {} open jobs. Close one or wait for it to end before posting another.",
         "error_code": "task_request_open_limit",

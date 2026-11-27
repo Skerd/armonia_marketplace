@@ -117,6 +117,10 @@ export type ShopMarketplaceReview = {
     createdAt?: string;
 };
 
+/**
+ * The service categories a portal page needs (D196): the ones active listings use with every category above them, and on
+ * the apex and the task board every top-level section too. With `section`, that section's whole branch.
+ */
 export type ShopListingTaxonomyResponse = {
     data: {
         categories: ShopListingCategory[];

@@ -373,11 +373,6 @@
         "error_code": "listing_service_area_required",
         "status": 400
     },
-    "listing_category_operator_only": {
-        "message": "Kategoritë e shërbimeve menaxhohen nga operatori i tregut.",
-        "error_code": "listing_category_operator_only",
-        "status": 403
-    },
     "task_request_open_limit": {
         "message": "Keni tashmë {} punë të hapura. Mbyllni një ose prisni të përfundojë para se të publikoni një tjetër.",
         "error_code": "task_request_open_limit",

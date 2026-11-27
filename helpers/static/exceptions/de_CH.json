@@ -373,11 +373,6 @@
         "error_code": "listing_service_area_required",
         "status": 400
     },
-    "listing_category_operator_only": {
-        "message": "Die Dienstleistungskategorien verwaltet der Betreiber des Marktplatzes.",
-        "error_code": "listing_category_operator_only",
-        "status": 403
-    },
     "task_request_open_limit": {
         "message": "Sie haben bereits {} offene Aufträge. Schliessen Sie einen oder warten Sie, bis er endet, bevor Sie einen neuen ausschreiben.",
         "error_code": "task_request_open_limit",

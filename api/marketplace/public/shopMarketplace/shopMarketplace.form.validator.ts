@@ -66,3 +66,12 @@ export function shopMarketplaceReviewsFormSchema(languageCode: string, form: any
         path: ["listingId"],
     });
 }
+
+/** `section`: a top-level service category whose whole branch to send (the job form); used categories otherwise (D196). */
+export type ShopListingTaxonomyFormType = {section?: string};
+
+export function shopListingTaxonomyFormSchema(languageCode: string, form: any = null) {
+    return z.object({
+        section: isObjectIdZod(form?.["sectionLabel"] ?? "section", languageCode).optional(),
+    });
+}
