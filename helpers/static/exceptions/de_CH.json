@@ -393,9 +393,9 @@
         "error_code": "task_board_bidder_not_allowed",
         "status": 403
     },
-    "dispute_operator_only": {
-        "message": "Über Streitfälle entscheidet nur der Marktplatz: Die Administratoren des Betreibers prüfen, entscheiden, schliessen oder entfernen sie.",
-        "error_code": "dispute_operator_only",
+    "dispute_platform_only": {
+        "message": "Nur die Plattform entscheidet über Streitfälle: Ihre Administratoren prüfen, lösen, schliessen oder entfernen sie.",
+        "error_code": "dispute_platform_only",
         "status": 403
     }
 }

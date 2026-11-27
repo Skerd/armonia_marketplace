@@ -393,9 +393,9 @@
         "error_code": "task_board_bidder_not_allowed",
         "status": 403
     },
-    "dispute_operator_only": {
-        "message": "Vetëm tregu vendos për mosmarrëveshjet: administratorët e operatorit i shqyrtojnë, i zgjidhin, i mbyllin ose i heqin.",
-        "error_code": "dispute_operator_only",
+    "dispute_platform_only": {
+        "message": "Vetëm platforma vendos për mosmarrëveshjet: administratorët e saj i shqyrtojnë, i zgjidhin, i mbyllin ose i heqin.",
+        "error_code": "dispute_platform_only",
         "status": 403
     }
 }

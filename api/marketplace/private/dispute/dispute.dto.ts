@@ -17,4 +17,4 @@ export type Dispute = OwnershipData & DeletedData & LifeCycleData & {
 export type DisputeListResponse = TableResponse<Dispute>;
 
 /** Whether the session company is the marketplace operator, which decides every dispute, and the caller one of its admins (D191). */
-export type DisputeAccessResponse = {data: {isOperator: boolean; canDecide: boolean}};
+export type DisputeAccessResponse = {data: {isPlatform: boolean; canDecide: boolean}};

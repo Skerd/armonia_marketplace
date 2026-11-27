@@ -393,9 +393,9 @@
         "error_code": "task_board_bidder_not_allowed",
         "status": 403
     },
-    "dispute_operator_only": {
-        "message": "Seule la place de marché tranche les litiges : les administrateurs de l'opérateur les examinent, les règlent, les clôturent ou les suppriment.",
-        "error_code": "dispute_operator_only",
+    "dispute_platform_only": {
+        "message": "Seule la plateforme tranche les litiges : ses administrateurs les examinent, les règlent, les clôturent ou les suppriment.",
+        "error_code": "dispute_platform_only",
         "status": 403
     }
 }

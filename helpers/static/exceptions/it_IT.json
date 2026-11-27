@@ -393,9 +393,9 @@
         "error_code": "task_board_bidder_not_allowed",
         "status": 403
     },
-    "dispute_operator_only": {
-        "message": "Solo il marketplace decide le controversie: gli amministratori dell'operatore le esaminano, le risolvono, le chiudono o le rimuovono.",
-        "error_code": "dispute_operator_only",
+    "dispute_platform_only": {
+        "message": "Solo la piattaforma decide le controversie: i suoi amministratori le esaminano, le risolvono, le chiudono o le rimuovono.",
+        "error_code": "dispute_platform_only",
         "status": 403
     }
 }

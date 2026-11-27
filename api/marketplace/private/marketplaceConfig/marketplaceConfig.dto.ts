@@ -8,8 +8,11 @@ export type MarketplaceConfig = DeletedData & OwnershipData & LifeCycleData & {
     currency?: CurrencySimple;
     /** The service sections the company works in ("What we provide", D196), named in the reader's language. */
     branches: ListingCategorySimple[];
-    /** This company operates the marketplace (D143): only it sees and uses `leadCap` and `openJobLimit`. */
-    isOperator: boolean;
+    /**
+     * Set by `ensure`: the session company is the platform company (D197), whose settings are the portal's job settings
+     * (`leadCap`, `openJobLimit`) and nothing else.
+     */
+    isPlatform?: boolean;
     leadCap?: number;
     openJobLimit?: number;
 };

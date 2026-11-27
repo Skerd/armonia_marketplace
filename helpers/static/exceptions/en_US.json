@@ -393,9 +393,9 @@
         "error_code": "task_board_bidder_not_allowed",
         "status": 403
     },
-    "dispute_operator_only": {
-        "message": "Only the marketplace decides disputes: the operator's administrators review, resolve, close or remove them.",
-        "error_code": "dispute_operator_only",
+    "dispute_platform_only": {
+        "message": "Only the platform decides disputes: its administrators review, resolve, close or remove them.",
+        "error_code": "dispute_platform_only",
         "status": 403
     }
 }
