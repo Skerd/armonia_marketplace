@@ -9,7 +9,7 @@ export type MarketplaceConfig = DeletedData & OwnershipData & LifeCycleData & {
     /** The service sections the company works in ("What we provide", D196), named in the reader's language. */
     branches: ListingCategorySimple[];
     /**
-     * Set by `ensure`: the session company is the platform company (D197), whose settings are the portal's job settings
+     * Set on the single read: the session company is the platform company (D197), whose settings are the portal's job settings
      * (`leadCap`, `openJobLimit`) and nothing else.
      */
     isPlatform?: boolean;
