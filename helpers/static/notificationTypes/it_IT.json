@@ -4,82 +4,99 @@
     "codes": {
       "TASK_REQUEST_CREATED": {
         "title": "Nuova richiesta di lavoro corrispondente",
+        "description": "Inviata quando un cliente pubblica una richiesta di lavoro adatta a uno dei tuoi annunci, o un tuo annuncio diventa adatto a una richiesta aperta. La riceve il fornitore dell'annuncio, nell'app e via email.",
         "message": "È stata pubblicata una nuova richiesta di lavoro adatta al tuo annuncio: {task}",
         "link": "/marketplace/leads?open={leadId}"
       },
       "TASK_REQUEST_CLOSED": {
         "title": "Richiesta di lavoro chiusa",
+        "description": "Inviata quando una richiesta di lavoro su cui hai fatto un'offerta viene chiusa dal cliente o scade senza offerte accettate. La ricevono i fornitori la cui offerta era ancora in attesa.",
         "message": "La richiesta di lavoro è stata chiusa: {task}",
         "link": "/marketplace/leads?open={leadId}"
       },
       "BID_ACCEPTED": {
         "title": "Offerta accettata",
+        "description": "Inviata quando il cliente accetta la tua offerta su una richiesta di lavoro, aprendo un ordine. La riceve il fornitore che ha fatto l'offerta.",
         "message": "La tua offerta è stata accettata per: {task}",
         "link": "/marketplace/leads?open={leadId}"
       },
       "BID_REJECTED": {
         "title": "Offerta rifiutata",
+        "description": "Inviata quando il cliente rifiuta la tua offerta su una richiesta di lavoro o accetta quella di un altro fornitore. La riceve il fornitore che ha fatto l'offerta.",
         "message": "La tua offerta è stata rifiutata per: {task}",
         "link": "/marketplace/leads?open={leadId}"
       },
       "ORDER_CREATED_FROM_LISTING": {
         "title": "Nuovo ordine per il tuo annuncio",
+        "description": "Inviata quando un cliente ordina uno dei tuoi annunci di servizio. La riceve il fornitore dell'annuncio, che può poi accettare l'ordine.",
         "message": "Nuovo ordine ricevuto per il tuo annuncio: {listing}",
         "link": "/marketplace/orders?open={orderId}"
       },
       "ORDER_ACCEPTED": {
         "title": "Ordine di servizio accettato",
+        "description": "Inviata quando il fornitore accetta il tuo ordine di servizio. La riceve il cliente che ha fatto l'ordine.",
         "message": "Il tuo ordine è stato accettato: {order}"
       },
       "ORDER_STARTED": {
         "title": "Lavoro iniziato",
+        "description": "Inviata quando il fornitore inizia il lavoro sul tuo ordine di servizio. La riceve il cliente che ha fatto l'ordine.",
         "message": "Il lavoro sul tuo ordine è iniziato: {order}"
       },
       "ORDER_CANCELLED": {
         "title": "Ordine di servizio annullato",
+        "description": "Inviata quando il cliente o il fornitore annulla un ordine di servizio. La riceve l'altra parte: il fornitore se ha annullato il cliente, il cliente se ha annullato il fornitore.",
         "message": "L'ordine è stato annullato: {order}",
         "link": "/marketplace/orders?open={providerOrderId}"
       },
       "ORDER_EXTENDED": {
         "title": "Scadenza di consegna prorogata",
+        "description": "Inviata quando il fornitore proroga di alcuni giorni la scadenza di consegna del tuo ordine di servizio. La riceve il cliente che ha fatto l'ordine.",
         "message": "Scadenza di consegna prorogata di {days} giorni per l'ordine: {order}"
       },
       "ORDER_DELIVERY_SUBMITTED": {
         "title": "Consegna inviata",
+        "description": "Inviata quando il fornitore consegna il lavoro del tuo ordine di servizio, perché tu lo accetti o chieda una revisione. La riceve il cliente che ha fatto l'ordine.",
         "message": "Consegna inviata per il tuo ordine: {order}. Controllala e accettala o richiedi una revisione."
       },
       "ORDER_DELIVERY_ACCEPTED": {
         "title": "Consegna accettata",
+        "description": "Inviata quando il cliente accetta la tua consegna, o questa viene accettata automaticamente dopo 3 giorni senza risposta; l'ordine è completato. La riceve il fornitore.",
         "message": "Consegna accettata! Ordine completato: {order}",
         "link": "/marketplace/orders?open={orderId}"
       },
       "ORDER_REVISION_REQUESTED": {
         "title": "Revisione richiesta",
+        "description": "Inviata quando il cliente chiede modifiche al lavoro che hai consegnato per un ordine di servizio. La riceve il fornitore dell'ordine.",
         "message": "Revisione richiesta per l'ordine: {order}",
         "link": "/marketplace/orders?open={orderId}"
       },
       "ORDER_MILESTONE_RELEASED": {
         "title": "Milestone rilasciata",
+        "description": "Inviata quando il cliente rilascia il pagamento di una milestone di un ordine di servizio, o la segna come pagata direttamente. La riceve il fornitore dell'ordine.",
         "message": "Milestone \"{milestone}\" rilasciata per l'ordine: {order}",
         "link": "/marketplace/orders?open={orderId}"
       },
       "DISPUTE_OPENED": {
         "title": "Controversia aperta",
+        "description": "Inviata quando il cliente o il fornitore apre una controversia su un ordine di servizio; poi decide il marketplace. La riceve l'altra parte dell'ordine.",
         "message": "È stata aperta una controversia sull'ordine: {order}",
         "link": "/marketplace/disputes?open={providerDisputeId}"
       },
       "DISPUTE_RESOLVED": {
         "title": "Controversia risolta",
+        "description": "Inviata quando il marketplace decide una controversia a favore del fornitore: l'ordine è completato e il pagamento ancora trattenuto viene rilasciato. La ricevono cliente e fornitore.",
         "message": "La controversia sull'ordine {order} è stata risolta; l'ordine è completato",
         "link": "/marketplace/disputes?open={providerDisputeId}"
       },
       "DISPUTE_CLOSED": {
         "title": "Controversia chiusa",
+        "description": "Inviata quando il marketplace decide una controversia a favore del cliente: l'ordine è annullato e il pagamento ancora trattenuto viene rimborsato. La ricevono cliente e fornitore.",
         "message": "La controversia sull'ordine {order} è stata chiusa; l'ordine è annullato",
         "link": "/marketplace/disputes?open={providerDisputeId}"
       },
       "DISPUTE_TO_DECIDE": {
         "title": "Controversia da decidere",
+        "description": "Inviata quando un cliente o un fornitore di qualsiasi azienda apre una controversia su un ordine di servizio. La ricevono gli amministratori dell'azienda della piattaforma, che la decidono.",
         "message": "Una controversia sull'ordine {order} presso {company} attende la decisione del marketplace",
         "link": "/marketplace/disputes?open={disputeId}"
       }

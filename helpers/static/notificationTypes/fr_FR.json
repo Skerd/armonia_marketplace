@@ -4,82 +4,99 @@
     "codes": {
       "TASK_REQUEST_CREATED": {
         "title": "Nouvelle demande de mission correspondante",
+        "description": "Envoyée lorsqu'un client publie une demande de mission correspondant à l'une de vos annonces, ou qu'une de vos annonces correspond à une demande ouverte. Destinataire : le prestataire de l'annonce, dans l'app et par e-mail.",
         "message": "Une nouvelle demande de mission correspondant à votre annonce a été publiée : {task}",
         "link": "/marketplace/leads?open={leadId}"
       },
       "TASK_REQUEST_CLOSED": {
         "title": "Demande de mission clôturée",
+        "description": "Envoyée lorsqu'une demande de mission sur laquelle vous avez fait une offre est clôturée par le client, ou expire sans offre acceptée. Destinataires : les prestataires dont l'offre était encore en attente.",
         "message": "La demande de mission a été clôturée : {task}",
         "link": "/marketplace/leads?open={leadId}"
       },
       "BID_ACCEPTED": {
         "title": "Offre acceptée",
+        "description": "Envoyée lorsque le client accepte votre offre sur une demande de mission, ce qui ouvre une commande. Destinataire : le prestataire qui a fait l'offre.",
         "message": "Votre offre a été acceptée pour : {task}",
         "link": "/marketplace/leads?open={leadId}"
       },
       "BID_REJECTED": {
         "title": "Offre refusée",
+        "description": "Envoyée lorsque le client refuse votre offre sur une demande de mission ou accepte celle d'un autre prestataire. Destinataire : le prestataire qui a fait l'offre.",
         "message": "Votre offre a été refusée pour : {task}",
         "link": "/marketplace/leads?open={leadId}"
       },
       "ORDER_CREATED_FROM_LISTING": {
         "title": "Nouvelle commande pour votre annonce",
+        "description": "Envoyée lorsqu'un client commande l'une de vos annonces de service. Destinataire : le prestataire de l'annonce, qui peut alors accepter la commande.",
         "message": "Nouvelle commande reçue pour votre annonce : {listing}",
         "link": "/marketplace/orders?open={orderId}"
       },
       "ORDER_ACCEPTED": {
         "title": "Commande de service acceptée",
+        "description": "Envoyée lorsque le prestataire accepte votre commande de service. Destinataire : le client qui a passé la commande.",
         "message": "Votre commande a été acceptée : {order}"
       },
       "ORDER_STARTED": {
         "title": "Travail commencé",
+        "description": "Envoyée lorsque le prestataire commence le travail sur votre commande de service. Destinataire : le client qui a passé la commande.",
         "message": "Le travail sur votre commande a commencé : {order}"
       },
       "ORDER_CANCELLED": {
         "title": "Commande de service annulée",
+        "description": "Envoyée lorsque le client ou le prestataire annule une commande de service. Destinataire : l'autre partie, le prestataire si le client a annulé, le client si c'est le prestataire.",
         "message": "La commande a été annulée : {order}",
         "link": "/marketplace/orders?open={providerOrderId}"
       },
       "ORDER_EXTENDED": {
         "title": "Délai de livraison prolongé",
+        "description": "Envoyée lorsque le prestataire prolonge de quelques jours le délai de livraison de votre commande de service. Destinataire : le client qui a passé la commande.",
         "message": "Délai de livraison prolongé de {days} jours pour la commande : {order}"
       },
       "ORDER_DELIVERY_SUBMITTED": {
         "title": "Livraison soumise",
+        "description": "Envoyée lorsque le prestataire livre le travail de votre commande de service, pour que vous l'acceptiez ou demandiez une révision. Destinataire : le client qui a passé la commande.",
         "message": "Livraison soumise pour votre commande : {order}. Veuillez la vérifier et l'accepter ou demander une révision."
       },
       "ORDER_DELIVERY_ACCEPTED": {
         "title": "Livraison acceptée",
+        "description": "Envoyée lorsque le client accepte votre livraison, ou qu'elle est acceptée automatiquement après 3 jours sans réponse ; la commande est terminée. Destinataire : le prestataire.",
         "message": "Livraison acceptée ! Commande terminée : {order}",
         "link": "/marketplace/orders?open={orderId}"
       },
       "ORDER_REVISION_REQUESTED": {
         "title": "Révision demandée",
+        "description": "Envoyée lorsque le client demande des modifications au travail que vous avez livré pour une commande de service. Destinataire : le prestataire de la commande.",
         "message": "Révision demandée pour la commande : {order}",
         "link": "/marketplace/orders?open={orderId}"
       },
       "ORDER_MILESTONE_RELEASED": {
         "title": "Jalon libéré",
+        "description": "Envoyée lorsque le client libère le paiement d'un jalon d'une commande de service, ou le marque comme payé directement. Destinataire : le prestataire de la commande.",
         "message": "Jalon « {milestone} » libéré pour la commande : {order}",
         "link": "/marketplace/orders?open={orderId}"
       },
       "DISPUTE_OPENED": {
         "title": "Litige ouvert",
+        "description": "Envoyée lorsque le client ou le prestataire ouvre un litige sur une commande de service ; la place de marché le tranche ensuite. Destinataire : l'autre partie de la commande.",
         "message": "Un litige a été ouvert sur la commande : {order}",
         "link": "/marketplace/disputes?open={providerDisputeId}"
       },
       "DISPUTE_RESOLVED": {
         "title": "Litige résolu",
+        "description": "Envoyée lorsque la place de marché tranche un litige en faveur du prestataire : la commande est terminée et le paiement encore retenu est libéré. Destinataires : le client et le prestataire.",
         "message": "Le litige sur la commande {order} a été résolu ; la commande est terminée",
         "link": "/marketplace/disputes?open={providerDisputeId}"
       },
       "DISPUTE_CLOSED": {
         "title": "Litige clos",
+        "description": "Envoyée lorsque la place de marché tranche un litige en faveur du client : la commande est annulée et le paiement encore retenu est remboursé. Destinataires : le client et le prestataire.",
         "message": "Le litige sur la commande {order} a été clos ; la commande est annulée",
         "link": "/marketplace/disputes?open={providerDisputeId}"
       },
       "DISPUTE_TO_DECIDE": {
         "title": "Litige à trancher",
+        "description": "Envoyée lorsqu'un client ou un prestataire, dans n'importe quelle entreprise, ouvre un litige sur une commande de service. Destinataires : les administrateurs de l'entreprise de la plateforme, qui le tranchent.",
         "message": "Un litige sur la commande {order} chez {company} attend la décision de la place de marché",
         "link": "/marketplace/disputes?open={disputeId}"
       }

@@ -4,82 +4,99 @@
     "codes": {
       "TASK_REQUEST_CREATED": {
         "title": "Neue passende Auftragsanfrage",
+        "description": "Wird gesendet, wenn ein Kunde eine Auftragsanfrage veröffentlicht, die zu einem Ihrer Dienstleistungsangebote passt, oder ein Angebot von Ihnen zu einer offenen Anfrage passt. Geht an den Anbieter, in der App und per E-Mail.",
         "message": "Eine neue Auftragsanfrage passend zu Ihrem Angebot wurde veröffentlicht: {task}",
         "link": "/marketplace/leads?open={leadId}"
       },
       "TASK_REQUEST_CLOSED": {
         "title": "Auftragsanfrage geschlossen",
+        "description": "Wird gesendet, wenn eine Auftragsanfrage, auf die Sie ein Angebot abgegeben haben, vom Kunden geschlossen wird oder ohne angenommenes Angebot abläuft. Geht an die Anbieter, deren Angebote noch offen waren.",
         "message": "Auftragsanfrage wurde geschlossen: {task}",
         "link": "/marketplace/leads?open={leadId}"
       },
       "BID_ACCEPTED": {
         "title": "Angebot angenommen",
+        "description": "Wird gesendet, wenn der Kunde Ihr Angebot zu einer Auftragsanfrage annimmt; dafür wird ein Auftrag eröffnet. Geht an den Anbieter, der das Angebot abgegeben hat.",
         "message": "Ihr Angebot wurde angenommen für: {task}",
         "link": "/marketplace/leads?open={leadId}"
       },
       "BID_REJECTED": {
         "title": "Angebot abgelehnt",
+        "description": "Wird gesendet, wenn der Kunde Ihr Angebot zu einer Auftragsanfrage ablehnt oder das Angebot eines anderen Anbieters annimmt. Geht an den Anbieter, der das Angebot abgegeben hat.",
         "message": "Ihr Angebot wurde abgelehnt für: {task}",
         "link": "/marketplace/leads?open={leadId}"
       },
       "ORDER_CREATED_FROM_LISTING": {
         "title": "Neuer Auftrag für Ihr Angebot",
+        "description": "Wird gesendet, wenn ein Kunde eines Ihrer Dienstleistungsangebote bestellt. Geht an den Anbieter, der den Auftrag dann annehmen kann.",
         "message": "Neuer Auftrag für Ihr Angebot eingegangen: {listing}",
         "link": "/marketplace/orders?open={orderId}"
       },
       "ORDER_ACCEPTED": {
         "title": "Dienstleistungsauftrag angenommen",
+        "description": "Wird gesendet, wenn der Anbieter Ihren Dienstleistungsauftrag annimmt. Geht an den Kunden, der den Auftrag erteilt hat.",
         "message": "Ihr Auftrag wurde angenommen: {order}"
       },
       "ORDER_STARTED": {
         "title": "Arbeit begonnen",
+        "description": "Wird gesendet, wenn der Anbieter mit der Arbeit an Ihrem Dienstleistungsauftrag beginnt. Geht an den Kunden, der den Auftrag erteilt hat.",
         "message": "Die Arbeit an Ihrem Auftrag hat begonnen: {order}"
       },
       "ORDER_CANCELLED": {
         "title": "Dienstleistungsauftrag storniert",
+        "description": "Wird gesendet, wenn der Kunde oder der Anbieter einen Dienstleistungsauftrag storniert. Geht an die andere Seite: an den Anbieter, wenn der Kunde storniert hat, sonst an den Kunden.",
         "message": "Auftrag wurde storniert: {order}",
         "link": "/marketplace/orders?open={providerOrderId}"
       },
       "ORDER_EXTENDED": {
         "title": "Liefertermin verlängert",
+        "description": "Wird gesendet, wenn der Anbieter den Liefertermin Ihres Dienstleistungsauftrags um einige Tage verlängert. Geht an den Kunden, der den Auftrag erteilt hat.",
         "message": "Liefertermin um {days} Tage verlängert für Auftrag: {order}"
       },
       "ORDER_DELIVERY_SUBMITTED": {
         "title": "Lieferung eingereicht",
+        "description": "Wird gesendet, wenn der Anbieter die Arbeit zu Ihrem Dienstleistungsauftrag liefert, damit Sie sie annehmen oder eine Überarbeitung anfordern. Geht an den Kunden, der den Auftrag erteilt hat.",
         "message": "Lieferung für Ihren Auftrag eingereicht: {order}. Bitte prüfen und annehmen oder eine Überarbeitung anfordern."
       },
       "ORDER_DELIVERY_ACCEPTED": {
         "title": "Lieferung angenommen",
+        "description": "Wird gesendet, wenn der Kunde Ihre Lieferung annimmt oder sie nach 3 Tagen ohne Antwort automatisch angenommen wird; der Auftrag ist abgeschlossen. Geht an den Anbieter.",
         "message": "Lieferung angenommen! Auftrag abgeschlossen: {order}",
         "link": "/marketplace/orders?open={orderId}"
       },
       "ORDER_REVISION_REQUESTED": {
         "title": "Überarbeitung angefordert",
+        "description": "Wird gesendet, wenn der Kunde Änderungen an der Arbeit verlangt, die Sie zu einem Dienstleistungsauftrag geliefert haben. Geht an den Anbieter des Auftrags.",
         "message": "Überarbeitung angefordert für Auftrag: {order}",
         "link": "/marketplace/orders?open={orderId}"
       },
       "ORDER_MILESTONE_RELEASED": {
         "title": "Meilenstein freigegeben",
+        "description": "Wird gesendet, wenn der Kunde die Zahlung für einen Meilenstein eines Dienstleistungsauftrags freigibt oder ihn als direkt bezahlt markiert. Geht an den Anbieter des Auftrags.",
         "message": "Meilenstein «{milestone}» freigegeben für Auftrag: {order}",
         "link": "/marketplace/orders?open={orderId}"
       },
       "DISPUTE_OPENED": {
         "title": "Streitfall eröffnet",
+        "description": "Wird gesendet, wenn der Kunde oder der Anbieter zu einem Dienstleistungsauftrag einen Streitfall eröffnet; der Marktplatz entscheidet ihn. Geht an die andere Seite des Auftrags.",
         "message": "Für den Auftrag wurde ein Streitfall eröffnet: {order}",
         "link": "/marketplace/disputes?open={providerDisputeId}"
       },
       "DISPUTE_RESOLVED": {
         "title": "Streitfall gelöst",
+        "description": "Wird gesendet, wenn der Marktplatz einen Streitfall zugunsten des Anbieters entscheidet: der Auftrag wird abgeschlossen und zurückgehaltenes Geld freigegeben. Geht an Kunde und Anbieter.",
         "message": "Der Streitfall zum Auftrag {order} wurde gelöst; der Auftrag ist abgeschlossen",
         "link": "/marketplace/disputes?open={providerDisputeId}"
       },
       "DISPUTE_CLOSED": {
         "title": "Streitfall geschlossen",
+        "description": "Wird gesendet, wenn der Marktplatz einen Streitfall zugunsten des Kunden entscheidet: der Auftrag wird storniert und zurückgehaltenes Geld erstattet. Geht an Kunde und Anbieter.",
         "message": "Der Streitfall zum Auftrag {order} wurde geschlossen; der Auftrag ist storniert",
         "link": "/marketplace/disputes?open={providerDisputeId}"
       },
       "DISPUTE_TO_DECIDE": {
         "title": "Streitfall zu entscheiden",
+        "description": "Wird gesendet, wenn ein Kunde oder Anbieter in irgendeiner Firma zu einem Dienstleistungsauftrag einen Streitfall eröffnet. Geht an die Administratoren der Plattformfirma, die ihn entscheiden.",
         "message": "Ein Streitfall zum Auftrag {order} bei {company} wartet auf den Entscheid des Marktplatzes",
         "link": "/marketplace/disputes?open={disputeId}"
       }

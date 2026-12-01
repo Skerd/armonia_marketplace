@@ -4,82 +4,99 @@
     "codes": {
       "TASK_REQUEST_CREATED": {
         "title": "Kërkesë e re pune që përputhet",
+        "description": "Dërgohet kur një klient publikon një kërkesë pune që përputhet me një nga shpalljet tuaja, ose kur një shpallje juaja përputhet me një kërkesë të hapur. E merr ofruesi i shpalljes, në aplikacion dhe me email.",
         "message": "U publikua një kërkesë e re pune që përputhet me shpalljen tuaj: {task}",
         "link": "/marketplace/leads?open={leadId}"
       },
       "TASK_REQUEST_CLOSED": {
         "title": "Kërkesa e punës u mbyll",
+        "description": "Dërgohet kur një kërkesë pune për të cilën keni dhënë ofertë mbyllet nga klienti, ose skadon pa u pranuar asnjë ofertë. E marrin ofruesit, ofertat e të cilëve ishin ende në pritje.",
         "message": "Kërkesa e punës u mbyll: {task}",
         "link": "/marketplace/leads?open={leadId}"
       },
       "BID_ACCEPTED": {
         "title": "Oferta u pranua",
+        "description": "Dërgohet kur klienti pranon ofertën tuaj për një kërkesë pune, gjë që hap një porosi. E merr ofruesi që dha ofertën.",
         "message": "Oferta juaj u pranua për: {task}",
         "link": "/marketplace/leads?open={leadId}"
       },
       "BID_REJECTED": {
         "title": "Oferta u refuzua",
+        "description": "Dërgohet kur klienti refuzon ofertën tuaj për një kërkesë pune ose pranon ofertën e një ofruesi tjetër. E merr ofruesi që dha ofertën.",
         "message": "Oferta juaj u refuzua për: {task}",
         "link": "/marketplace/leads?open={leadId}"
       },
       "ORDER_CREATED_FROM_LISTING": {
         "title": "Porosi e re për shpalljen tuaj",
+        "description": "Dërgohet kur një klient porosit një nga shpalljet tuaja të shërbimit. E merr ofruesi i shpalljes, i cili pastaj mund ta pranojë porosinë.",
         "message": "U mor një porosi e re për shpalljen tuaj: {listing}",
         "link": "/marketplace/orders?open={orderId}"
       },
       "ORDER_ACCEPTED": {
         "title": "Porosia e shërbimit u pranua",
+        "description": "Dërgohet kur ofruesi pranon porosinë tuaj të shërbimit. E merr klienti që bëri porosinë.",
         "message": "Porosia juaj u pranua: {order}"
       },
       "ORDER_STARTED": {
         "title": "Puna filloi",
+        "description": "Dërgohet kur ofruesi fillon punën për porosinë tuaj të shërbimit. E merr klienti që bëri porosinë.",
         "message": "Puna për porosinë tuaj filloi: {order}"
       },
       "ORDER_CANCELLED": {
         "title": "Porosia e shërbimit u anulua",
+        "description": "Dërgohet kur klienti ose ofruesi anulon një porosi shërbimi. E merr pala tjetër: ofruesi kur anuloi klienti, klienti kur anuloi ofruesi.",
         "message": "Porosia u anulua: {order}",
         "link": "/marketplace/orders?open={providerOrderId}"
       },
       "ORDER_EXTENDED": {
         "title": "Afati i dorëzimit u zgjat",
+        "description": "Dërgohet kur ofruesi zgjat me disa ditë afatin e dorëzimit të porosisë suaj të shërbimit. E merr klienti që bëri porosinë.",
         "message": "Afati i dorëzimit u zgjat me {days} ditë për porosinë: {order}"
       },
       "ORDER_DELIVERY_SUBMITTED": {
         "title": "Dorëzimi u paraqit",
+        "description": "Dërgohet kur ofruesi dorëzon punën për porosinë tuaj të shërbimit, që ta pranoni ose të kërkoni një rishikim. E merr klienti që bëri porosinë.",
         "message": "Dorëzimi u paraqit për porosinë tuaj: {order}. Ju lutemi rishikojeni dhe pranojeni ose kërkoni një rishikim."
       },
       "ORDER_DELIVERY_ACCEPTED": {
         "title": "Dorëzimi u pranua",
+        "description": "Dërgohet kur klienti pranon dorëzimin tuaj, ose ai pranohet automatikisht pas 3 ditësh pa përgjigje; porosia përfundon. E merr ofruesi.",
         "message": "Dorëzimi u pranua! Porosia përfundoi: {order}",
         "link": "/marketplace/orders?open={orderId}"
       },
       "ORDER_REVISION_REQUESTED": {
         "title": "U kërkua rishikim",
+        "description": "Dërgohet kur klienti kërkon ndryshime në punën që keni dorëzuar për një porosi shërbimi. E merr ofruesi i porosisë.",
         "message": "U kërkua rishikim për porosinë: {order}",
         "link": "/marketplace/orders?open={orderId}"
       },
       "ORDER_MILESTONE_RELEASED": {
         "title": "Faza u lirua",
+        "description": "Dërgohet kur klienti liron pagesën për një fazë të një porosie shërbimi, ose e shënon si të paguar drejtpërdrejt. E merr ofruesi i porosisë.",
         "message": "Faza \"{milestone}\" u lirua për porosinë: {order}",
         "link": "/marketplace/orders?open={orderId}"
       },
       "DISPUTE_OPENED": {
         "title": "Mosmarrëveshja u hap",
+        "description": "Dërgohet kur klienti ose ofruesi hap një mosmarrëveshje për një porosi shërbimi; pastaj vendos tregu. E merr pala tjetër e porosisë.",
         "message": "U hap një mosmarrëveshje për porosinë: {order}",
         "link": "/marketplace/disputes?open={providerDisputeId}"
       },
       "DISPUTE_RESOLVED": {
         "title": "Mosmarrëveshja u zgjidh",
+        "description": "Dërgohet kur tregu e vendos një mosmarrëveshje në favor të ofruesit: porosia përfundon dhe pagesa e mbajtur lirohet. E marrin klienti dhe ofruesi.",
         "message": "Mosmarrëveshja për porosinë {order} u zgjidh; porosia përfundoi",
         "link": "/marketplace/disputes?open={providerDisputeId}"
       },
       "DISPUTE_CLOSED": {
         "title": "Mosmarrëveshja u mbyll",
+        "description": "Dërgohet kur tregu e vendos një mosmarrëveshje në favor të klientit: porosia anulohet dhe pagesa e mbajtur rimbursohet. E marrin klienti dhe ofruesi.",
         "message": "Mosmarrëveshja për porosinë {order} u mbyll; porosia u anulua",
         "link": "/marketplace/disputes?open={providerDisputeId}"
       },
       "DISPUTE_TO_DECIDE": {
         "title": "Mosmarrëveshje për t'u vendosur",
+        "description": "Dërgohet kur një klient ose ofrues në çdo kompani hap një mosmarrëveshje për një porosi shërbimi. E marrin administratorët e kompanisë së platformës, që e vendosin.",
         "message": "Një mosmarrëveshje për porosinë {order} te {company} pret vendimin e tregut",
         "link": "/marketplace/disputes?open={disputeId}"
       }
