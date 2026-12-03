@@ -90,6 +90,8 @@ export type ShopProviderProfile = ShopProviderSummary & {
     /** IANA zone the `availability` windows are in: the profile's, else the company's (D105). Set with the windows. */
     availabilityTimeZone?: string;
     portfolio?: string[];
+    /** Uploaded clips (Media ids), shown after the portfolio photos. */
+    portfolioVideos?: string[];
     averageRating?: number;
     reviewCount?: number;
     completionRate?: number;

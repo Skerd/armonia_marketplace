@@ -21,6 +21,7 @@ export type ProviderProfile = OwnershipData & DeletedData & LifeCycleData & {
     skills?: string[];
     bio?: string;
     portfolio?: Media[];
+    portfolioVideos?: Media[];
     /** Weekly recurring availability windows. */
     availability?: ProviderAvailabilitySlot[];
     /** IANA zone of `availability`; unset means the company's zone. */

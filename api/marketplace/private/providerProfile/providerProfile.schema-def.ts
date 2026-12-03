@@ -8,6 +8,7 @@ export const ProviderProfileSchemaDef = {
     skills: {type: "stringArray", required: false},
     bio: {type: "string", required: false},
     portfolio: {type: "mediaIdArray", required: false, publicAccess: true},
+    portfolioVideos: {type: "mediaIdArray", required: false, publicAccess: true},
     /** Weekly windows a booking must fall inside (D105), in `timezone`; empty means no restriction. */
     availability: {
         type: "embeddedArray",
